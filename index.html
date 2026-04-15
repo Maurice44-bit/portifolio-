@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maurice T — Front-End Developer</title>
+  <meta name="description" content="Personal portfolio of Maurice T, a Front-End Developer based in Rwanda." />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Favicon via SVG data URI (works offline) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ─────────────────────────────────── -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a class="nav-logo" href="index.html">&lt;<span>Maurice</span>/&gt;</a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="pages/about.html">About</a></li>
+      <li><a href="pages/services.html">Services</a></li>
+      <li><a href="pages/gallery.html">Gallery</a></li>
+      <li><a href="pages/blog.html">Blog</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      <a href="pages/contact.html" class="btn btn-primary" style="padding:0.5rem 1.2rem;font-size:0.85rem;">Hire Me</a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html">🏠 Home</a>
+    <a href="pages/about.html">👤 About</a>
+    <a href="pages/services.html">⚙️ Services</a>
+    <a href="pages/gallery.html">🖼️ Gallery</a>
+    <a href="pages/blog.html">📝 Blog</a>
+    <a href="pages/contact.html">📬 Contact</a>
+  </div>
+
+  <!-- ── HERO ───────────────────────────────────── -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero-bg.svg" alt="" aria-hidden="true" />
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="tag">
+          <span>🟢</span> Available for freelance
+        </div>
+        <h1>Hi, I'm <br><span class="highlight">Maurice T</span></h1>
+        <p class="role">// Front-End Developer &amp; UI Designer</p>
+        <p>I craft beautiful, responsive, and interactive web experiences using modern HTML, CSS, and JavaScript — turning ideas into digital reality.</p>
+        <div class="hero-buttons">
+          <a href="pages/services.html" class="btn btn-primary">View My Work ✦</a>
+          <a href="pages/contact.html" class="btn btn-outline">Get In Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <h3>25+</h3>
+            <p>Projects Done</p>
+          </div>
+          <div class="stat">
+            <h3>3+</h3>
+            <p>Years Exp.</p>
+          </div>
+          <div class="stat">
+            <h3>15+</h3>
+            <p>Happy Clients</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="profile-wrapper">
+          <img src="images/profile.svg" alt="Maurice T profile photo" />
+          <div class="profile-ring"></div>
+          <div class="floating-badge badge-1">
+            <span>⚡</span> HTML5 Expert
+          </div>
+          <div class="floating-badge badge-2">
+            <span>🎨</span> UI/UX Design
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS PREVIEW ─────────────────────────── -->
+  <div class="skills-preview">
+    <div class="skills-grid">
+      <div class="skill-item reveal">
+        <div class="skill-icon">🌐</div>
+        <p>HTML5</p>
+        <small>Semantic Markup</small>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-icon">🎨</div>
+        <p>CSS3</p>
+        <small>Animations &amp; Layouts</small>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-icon">⚡</div>
+        <p>JavaScript</p>
+        <small>Interactive UIs</small>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-icon">📱</div>
+        <p>Responsive Design</p>
+        <small>Mobile-First</small>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-icon">🔧</div>
+        <p>Git &amp; GitHub</p>
+        <small>Version Control</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── FEATURED PROJECTS ──────────────────────── -->
+  <section class="section" id="projects">
+    <div class="section-header">
+      <span class="section-tag">// Portfolio</span>
+      <h2 class="section-title">Featured <span style="background:linear-gradient(135deg,#818cf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Projects</span></h2>
+      <div class="title-line"></div>
+      <p class="section-subtitle">A selection of my recent work — each built with care, creativity, and clean code.</p>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <article class="project-card reveal">
+        <div class="project-img">
+          <img src="images/project1.svg" alt="E-Commerce Dashboard project screenshot" loading="lazy" />
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="project-tag">HTML5</span>
+            <span class="project-tag">CSS3</span>
+            <span class="project-tag">JavaScript</span>
+          </div>
+          <h3>E-Commerce Dashboard</h3>
+          <p>A fully responsive admin dashboard with charts, data tables, and real-time notifications for online stores.</p>
+          <div class="project-links">
+            <a href="#" class="project-link">🔗 Live Demo</a>
+            <a href="#" class="project-link">📁 Source Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card reveal">
+        <div class="project-img">
+          <img src="images/project2.svg" alt="Business Analytics App screenshot" loading="lazy" />
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="project-tag">CSS Grid</span>
+            <span class="project-tag">Flexbox</span>
+            <span class="project-tag">Charts.js</span>
+          </div>
+          <h3>Business Analytics App</h3>
+          <p>Interactive analytics platform with dynamic charts, KPI cards, and responsive data visualization panels.</p>
+          <div class="project-links">
+            <a href="#" class="project-link">🔗 Live Demo</a>
+            <a href="#" class="project-link">📁 Source Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card reveal">
+        <div class="project-img">
+          <img src="images/project3.svg" alt="Portfolio CMS project screenshot" loading="lazy" />
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="project-tag">Vanilla JS</span>
+            <span class="project-tag">LocalStorage</span>
+            <span class="project-tag">CSS Animations</span>
+          </div>
+          <h3>Portfolio CMS</h3>
+          <p>A content management interface for portfolios — featuring drag-and-drop, live preview, and dark mode.</p>
+          <div class="project-links">
+            <a href="#" class="project-link">🔗 Live Demo</a>
+            <a href="#" class="project-link">📁 Source Code</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center;margin-top:3rem;">
+      <a href="pages/services.html" class="btn btn-outline">See All Work →</a>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS SLIDER ────────────────────── -->
+  <div class="slider-section">
+    <div class="slider-wrapper">
+      <div class="section-header" style="margin-bottom:2.5rem;">
+        <span class="section-tag">// Testimonials</span>
+        <h2>What Clients <span style="background:linear-gradient(135deg,#818cf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Say</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="slider-container">
+        <div class="slider-track">
+          <div class="slide">
+            <p class="slide-quote">Maurice delivered an outstanding website for our startup. The design was modern, the code was clean, and the site loaded fast. He exceeded every expectation.</p>
+            <div class="slide-author">
+              <div class="slide-avatar">👩‍💼</div>
+              <div class="slide-author-info">
+                <h4>Marie Uwase</h4>
+                <p>CEO, TechStart Rwanda</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <p class="slide-quote">Working with Maurice was a pleasure. He understood our brand instantly and created a responsive website that our customers absolutely love.</p>
+            <div class="slide-author">
+              <div class="slide-avatar">👨‍💼</div>
+              <div class="slide-author-info">
+                <h4>Jean-Pierre Habimana</h4>
+                <p>Director, Kigali Business Hub</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <p class="slide-quote">Professional, detail-oriented, and creative. Maurice rebuilt our company website and it's now one of the best in our industry. Highly recommended!</p>
+            <div class="slide-author">
+              <div class="slide-avatar">👩‍🎓</div>
+              <div class="slide-author-info">
+                <h4>Aline Mukamana</h4>
+                <p>Marketing Manager, EduPlus</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn prev" aria-label="Previous slide">←</button>
+        <div class="slider-dots">
+          <div class="dot active" aria-label="Slide 1"></div>
+          <div class="dot" aria-label="Slide 2"></div>
+          <div class="dot" aria-label="Slide 3"></div>
+        </div>
+        <button class="slider-btn next" aria-label="Next slide">→</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── CTA ────────────────────────────────────── -->
+  <section class="section" style="text-align:center;">
+    <div class="card reveal" style="max-width:700px;margin:0 auto;background:linear-gradient(135deg,rgba(79,70,229,0.15),rgba(124,58,237,0.1));border-color:rgba(79,70,229,0.3);">
+      <span style="font-size:3rem;">🚀</span>
+      <h2 style="margin:1rem 0 0.5rem;">Ready to build something amazing?</h2>
+      <p style="margin-bottom:2rem;max-width:500px;margin-left:auto;margin-right:auto;">Let's collaborate and bring your vision to life. I'm available for freelance projects and open to new opportunities.</p>
+      <a href="pages/contact.html" class="btn btn-primary">Start a Project →</a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">&lt;Maurice/&gt;</div>
+          <p>A passionate Front-End Developer crafting beautiful and functional web experiences from Rwanda.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="GitHub">🐙</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <a href="index.html">Home</a>
+          <a href="pages/about.html">About Me</a>
+          <a href="pages/services.html">Services</a>
+          <a href="pages/gallery.html">Gallery</a>
+          <a href="pages/blog.html">Blog</a>
+          <a href="pages/contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="pages/services.html">Web Design</a>
+          <a href="pages/services.html">Front-End Dev</a>
+          <a href="pages/services.html">UI/UX Design</a>
+          <a href="pages/services.html">Responsive Dev</a>
+          <a href="pages/services.html">Consultation</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:maurice@example.com">maurice@example.com</a>
+          <a href="tel:+250791012260">+250 791012260</a>
+          <a href="#">Kigali, Rwanda</a>
+          <a href="pages/contact.html">Send Message</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Maurice T . All rights reserved.</p>
+        <p style="font-family:var(--font-mono);font-size:0.8rem;color:var(--text-muted);">Built with HTML · CSS · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
