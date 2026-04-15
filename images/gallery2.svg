@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="10" fill="#042f2e"/>
+  <polygon points="200,30 370,270 30,270" fill="none" stroke="#10b981" stroke-width="2" opacity="0.6"/>
+  <polygon points="200,80 320,250 80,250" fill="none" stroke="#34d399" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="200" cy="150" r="30" fill="#10b981" opacity="0.3"/>
+  <text x="200" y="158" text-anchor="middle" font-family="monospace" font-size="18" fill="#10b981">UI/UX</text>
+</svg>

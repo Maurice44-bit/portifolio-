@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Maurice T</title>
+  <meta name="description" content="Articles, tips, and insights on front-end development and web design by Maurice T." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a class="nav-logo" href="../index.html">&lt;<span>Maurice</span>/&gt;</a>
+    <ul class="nav-links" role="list">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      <a href="contact.html" class="btn btn-primary" style="padding:0.5rem 1.2rem;font-size:0.85rem;">Hire Me</a>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-nav">
+    <a href="../index.html">🏠 Home</a>
+    <a href="about.html">👤 About</a>
+    <a href="services.html">⚙️ Services</a>
+    <a href="gallery.html">🖼️ Gallery</a>
+    <a href="blog.html">📝 Blog</a>
+    <a href="contact.html">📬 Contact</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div>
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a><span>›</span><span>Blog</span>
+      </div>
+      <h1>Dev <span style="background:linear-gradient(135deg,#818cf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Blog</span></h1>
+      <p>Thoughts, tutorials, and insights on front-end development and web design.</p>
+    </div>
+  </header>
+
+  <!-- BLOG SECTION -->
+  <section class="section">
+    <div class="blog-grid">
+
+      <!-- Posts -->
+      <main class="blog-posts" aria-label="Blog posts">
+
+        <article class="blog-card reveal">
+          <div class="blog-card-img">
+            <img src="../images/project1.svg" alt="CSS Grid guide illustration" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-cat">CSS</span>
+              <span class="blog-date">📅 April 10, 2026</span>
+            </div>
+            <h3>Mastering CSS Grid: A Complete Beginner's Guide</h3>
+            <p>CSS Grid is one of the most powerful layout tools in modern CSS. In this guide, we'll cover everything from basic grid containers to complex multi-area layouts with practical examples.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card reveal">
+          <div class="blog-card-img">
+            <img src="../images/project2.svg" alt="JavaScript ES6 illustration" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-cat">JavaScript</span>
+              <span class="blog-date">📅 March 28, 2026</span>
+            </div>
+            <h3>10 ES6+ Features Every Front-End Developer Must Know</h3>
+            <p>Modern JavaScript has evolved dramatically. Arrow functions, destructuring, template literals, async/await — here's a practical walkthrough of the features that will transform your code.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card reveal">
+          <div class="blog-card-img">
+            <img src="../images/project3.svg" alt="Responsive design illustration" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-cat">Design</span>
+              <span class="blog-date">📅 March 15, 2026</span>
+            </div>
+            <h3>Responsive Design Best Practices in 2026</h3>
+            <p>Responsive design is no longer optional. With mobile traffic dominating the web, building mobile-first interfaces is essential. Explore the best patterns, breakpoints, and techniques.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card reveal">
+          <div class="blog-card-img">
+            <img src="../images/gallery3.svg" alt="HTML5 Semantics illustration" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-cat">HTML</span>
+              <span class="blog-date">📅 February 20, 2026</span>
+            </div>
+            <h3>Why Semantic HTML Still Matters in 2026</h3>
+            <p>Semantic HTML isn't just good practice — it's critical for SEO, accessibility, and maintainability. Learn why choosing the right elements makes all the difference.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card reveal">
+          <div class="blog-card-img">
+            <img src="../images/gallery1.svg" alt="Performance optimization illustration" loading="lazy" />
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <span class="blog-cat">Performance</span>
+              <span class="blog-date">📅 January 30, 2026</span>
+            </div>
+            <h3>Web Performance Optimization: Speed Up Your Website</h3>
+            <p>A fast website means better SEO and happier users. Discover practical techniques for image optimization, lazy loading, code splitting, and caching strategies.</p>
+            <a href="#" class="read-more">Read More →</a>
+          </div>
+        </article>
+
+      </main>
+
+      <!-- Sidebar -->
+      <aside class="blog-sidebar" aria-label="Blog sidebar">
+
+        <!-- Clock Widget -->
+        <div class="sidebar-widget reveal">
+          <h4>🕒 Current Time</h4>
+          <div class="clock-widget">
+            <div class="clock-display" id="clock">00:00:00</div>
+            <div class="clock-date" id="clock-date"></div>
+            <div class="clock-greeting" id="clock-greeting"></div>
+          </div>
+        </div>
+
+        <!-- Search -->
+        <div class="sidebar-widget reveal">
+          <h4>🔍 Search Posts</h4>
+          <div class="search-form">
+            <input type="text" placeholder="Search articles..." aria-label="Search blog posts" />
+            <button aria-label="Search">🔍</button>
+          </div>
+        </div>
+
+        <!-- Categories -->
+        <div class="sidebar-widget reveal">
+          <h4>📂 Categories</h4>
+          <div class="categories-list">
+            <a href="#">HTML &amp; Semantics <span class="count">4</span></a>
+            <a href="#">CSS Techniques <span class="count">6</span></a>
+            <a href="#">JavaScript <span class="count">5</span></a>
+            <a href="#">UI/UX Design <span class="count">3</span></a>
+            <a href="#">Performance <span class="count">2</span></a>
+            <a href="#">Career &amp; Tips <span class="count">4</span></a>
+          </div>
+        </div>
+
+        <!-- Tags -->
+        <div class="sidebar-widget reveal">
+          <h4>🏷️ Popular Tags</h4>
+          <div class="tags-list">
+            <a href="#" class="tag-link">HTML5</a>
+            <a href="#" class="tag-link">CSS Grid</a>
+            <a href="#" class="tag-link">JavaScript</a>
+            <a href="#" class="tag-link">Responsive</a>
+            <a href="#" class="tag-link">Flexbox</a>
+            <a href="#" class="tag-link">ES6</a>
+            <a href="#" class="tag-link">Animation</a>
+            <a href="#" class="tag-link">Accessibility</a>
+            <a href="#" class="tag-link">SEO</a>
+            <a href="#" class="tag-link">Performance</a>
+          </div>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="sidebar-widget reveal" style="background:linear-gradient(135deg,rgba(79,70,229,0.1),rgba(124,58,237,0.1));border-color:rgba(79,70,229,0.3);">
+          <h4>📬 Newsletter</h4>
+          <p style="font-size:0.88rem;margin-bottom:1rem;color:var(--text-secondary);">Get dev tips delivered to your inbox weekly.</p>
+          <div style="display:flex;flex-direction:column;gap:0.6rem;">
+            <input type="email" placeholder="your@email.com"
+              style="padding:0.6rem 1rem;background:var(--bg-dark);border:1px solid var(--border);border-radius:8px;color:var(--text-primary);font-family:var(--font-body);font-size:0.9rem;outline:none;"
+              aria-label="Newsletter email" />
+            <button class="btn btn-primary" style="justify-content:center;">Subscribe ✦</button>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">&lt;Maurice/&gt;</div>
+          <p>Front-End Developer crafting digital experiences from Rwanda.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link">🐙</a>
+            <a href="#" class="social-link">💼</a>
+            <a href="#" class="social-link">🐦</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <a href="../index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Recent Posts</h4>
+          <a href="#">Mastering CSS Grid</a>
+          <a href="#">10 ES6+ Features</a>
+          <a href="#">Responsive Design 2026</a>
+          <a href="#">Semantic HTML</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:maurice@example.com">maurice@example.com</a>
+          <a href="#">Kigali, Rwanda</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Maurice T. All rights reserved.</p>
+        <p style="font-family:var(--font-mono);font-size:0.8rem;color:var(--text-muted);">Built with HTML · CSS · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>
